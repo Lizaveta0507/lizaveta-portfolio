@@ -1,0 +1,77 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лизавета — графический дизайнер</title><meta name="description" content="Портфолио Лизаветы, айдентика, упаковка и постеры, проекты VENT и ЯМИ">
+<link rel="icon" href="name.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warm"><feTurbulence type="fractalNoise" baseFrequency=".013 .027" numOctaves="2" result="wave"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="wave" scale="0"></feDisplacementMap></filter></svg>
+<main id="home">
+<section id="top">
+<header><span>портфолио</span></header>
+<div class="intro"><h1><img class="lettering" src="name.svg" alt="Лизавета" width="778" height="188">графический дизайнер</h1></div>
+<div class="portrait"><div class="paper"><canvas id="burst" aria-hidden="true"></canvas><img src="liza.webp" alt="Лизавета в чёрной оправе и куртке в горох" fetchpriority="high">
+<svg class="tone" aria-hidden="true" viewBox="0 0 1024 1536">
+<defs>
+<filter id="soften"><feGaussianBlur stdDeviation="9"/></filter>
+<mask id="hair"><path style="stroke:none;fill:white;filter:url(#soften)" d="M0 0H1024V1070L860 898Q846 1045 682 1225L500 1536H318Q322 1365 499 1218Q688 1030 735 784L770 613L803 422L756 370L623 202Q470 111 359 247L330 382L259 441L342 585L366 585L424 685L360 724Q405 1030 263 1200L57 1497L0 1443Z"/></mask>
+<mask id="lip"><path style="fill:white;stroke:none;filter:url(#soften)" d="M443 647Q466 615 498 624Q532 607 603 640Q519 748 443 647"/></mask>
+<filter id="inkHair"><feColorMatrix values=".54 0 0 0 0 0 .59 0 0 0 0 0 .68 0 0 0 0 0 1 0"/></filter>
+<filter id="lipColor"><feColorMatrix values="1.05 0 0 0 0 0 .92 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+<filter id="matte" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 -18 17.9 0"/></filter>
+</defs>
+<image href="liza.webp" width="1024" height="1536" mask="url(#hair)" filter="url(#inkHair)"/>
+<image href="liza.webp" width="1024" height="1536" mask="url(#lip)" filter="url(#lipColor)"/>
+</svg></div></div>
+</section>
+<section id="projects"><h2>Проекты</h2><div class="cards"></div></section>
+<section id="posters"><h2>Постеры</h2>
+<div class="wheel" tabindex="0" role="region" aria-label="Карусель постеров"></div>
+<div class="picker"><button aria-label="Предыдущий постер">‹</button><button id="expand"></button><button aria-label="Следующий постер">›</button></div>
+<div class="hint">Потяни в сторону или нажми на постер</div></section>
+<section id="about"><h2>Обо мне</h2><div class="bio">
+<div class="personal">
+<div class="objects">
+<div class="gear">
+<button type="button" class="camera" aria-label="Цифровой фотоаппарат"></button>
+<button type="button" class="phones" aria-label="Проводные наушники"></button>
+<button type="button" class="glasses" aria-label="Очки"></button>
+</div>
+<button type="button" class="film" aria-label="О фотолентах"></button>
+</div><div id="fact" aria-live="polite">Нажми на любой предмет</div></div>
+<div class="aboutText"><div class="hand">Привет, я Лиза</div>
+<p>Я графический дизайнер<br>Разрабатываю айдентику и упаковку, делаю постеры и презентации</p>
+<details name="skills"><summary>Что я делаю</summary>
+<p><strong>Айдентика</strong><br>Придумываю концепцию бренда, рисую логотип и собираю фирменный стиль</p>
+<p><strong>Упаковка и печать</strong><br>Оформляю упаковку, визитки и приглашения<br>Готовлю макеты к печати</p>
+<p><strong>Графика</strong><br>Делаю постеры и принты для одежды<br>В презентациях работаю со структурой и вёрсткой слайдов</p></details>
+<details name="skills"><summary>В чём работаю</summary><div class="apps"><span>Illustrator</span><span>Photoshop</span><span>Archicad</span><span>Figma</span></div></details>
+<details name="skills"><summary>Как я работаю</summary>
+<ol><li><strong>Знакомимся</strong>Списываемся или созваниваемся<br>Обсуждаем задачу, сроки и бюджет</li>
+<li><strong>Заполняем бриф</strong>Я спрашиваю, кто будет пользоваться продуктом и где появится дизайн<br>Смотрим примеры и решаем, какие макеты нужны</li>
+<li><strong>Выбираем направление</strong>Собираю референсы и показываю первые эскизы<br>Обсуждаем, что подходит проекту и почему</li>
+<li><strong>Проверяем на носителях</strong>Показываю, как дизайн выглядит на упаковке, в печати или на экране<br>Собираю обратную связь и вношу правки</li>
+<li><strong>Передаю файлы</strong>После согласования собираю исходники и готовые макеты в нужных форматах</li></ol></details>
+</div></div></section>
+<section id="contacts"><h2>Контакты</h2>
+<div class="contact"><div class="hand">Давайте работать<br>вместе</div>
+<div class="peek">
+<button type="button" class="cat" aria-label="Нажми, чтобы кот подмигнул">
+<span aria-hidden="true" class="tap">тык</span><svg viewBox="0 0 385 308" aria-hidden="true">
+<defs>
+<clipPath id="paw"><polygon points="0,90 147,90 196,0 278,0 320,53 385,100 385,386 351,386 341,403 327,409 297,410 280,403 272,389 114,389 105,400 96,408 73,410 46,405 38,387 0,387"/></clipPath>
+<radialGradient id="fade"><stop offset=".62" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="soft"><ellipse fill="url(#fade)" cx="180" cy="214" rx="43" ry="38"/></mask>
+</defs>
+<g transform="translate(-23 0) rotate(32 205 210)"><image x="-99" y="-523" width="1195" height="1316" href="eyes.png" clip-path="url(#paw)"/>
+<image class="lid" x="-46" y="18" width="425" height="383" href="wink.webp" mask="url(#soft)"/></g><path d="M37 157L6 145M32 175L2 178M41 194L16 210" style="stroke-width:6"/>
+</svg></button></div>
+<a href="https://t.me/llizavett" target="_blank" rel="noopener">Telegram<small>@llizavett</small></a>
+<a href="https://www.instagram.com/eliza.beth.nar/" target="_blank" rel="noopener">Instagram<small>@eliza.beth.nar</small></a>
+<a href="https://ru.pinterest.com/elizavetanar5/" target="_blank" rel="noopener">Pinterest<small>@elizavetanar5</small></a>
+</div></section>
+<footer><a href="#top" aria-label="Лизавета, графический дизайнер, наверх"><span>графический дизайнер</span><img src="name.svg" alt="Лизавета"></a></footer></main>
+<article hidden></article>
+<a href="#top" id="up" hidden>наверх</a>
+<dialog id="connect" class="contact" aria-label="Связаться с Лизой"><button aria-label="Закрыть">×</button><div class="count" aria-hidden="true"><i>3</i><i>2</i><i>1</i></div><div class="hand" tabindex="-1" autofocus>Давайте работать вместе</div></dialog>
+<nav><a href="#projects">проекты</a><a href="#posters">постеры</a><a href="#about">обо мне</a><a href="#contacts">связаться</a></nav>
+<dialog id="viewer" aria-label="Просмотр постера"><button aria-label="Закрыть" id="close">×</button><div class="wall"><img alt=""></div><button id="framing">Посмотреть в раме</button></dialog>
+<script src="content.js"></script><script src="main.js"></script></body></html>
